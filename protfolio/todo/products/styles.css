@@ -1,0 +1,5 @@
+body { font-family:sans-serif; padding:20px; }
+h1 { color:#22d3ee; }
+.controls { margin-bottom:20px; }
+#productGrid { display:grid; gap:15px; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); }
+.card { padding:15px; background:#f3f4f6; border-radius:8px; }
